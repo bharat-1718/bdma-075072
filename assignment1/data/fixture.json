@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "_id": "QA-ORPHAN",
+      "store_id": "S2",
+      "customer_id": "MISSING",
+      "placed_at": "2026-04-13T13:38:00Z",
+      "status": "completed",
+      "items": [
+        {
+          "product_id": "P06",
+          "unit_id": "U00001",
+          "price_inr": 18000
+        }
+      ],
+      "total_inr": 18000
+    }
+  ],
+  "units": [
+    {
+      "_id": "QA-BAD-GRADE",
+      "store_id": "S2",
+      "product_id": "P06",
+      "received_at": "2026-02-18T13:38:00Z",
+      "grade": "?",
+      "state": "sold"
+    }
+  ]
+}
