@@ -1,0 +1,497 @@
+{
+  "mongoVersion": "9.0.8",
+  "documents": 8760,
+  "closedHours": 295,
+  "minimumHours": 30,
+  "verifiedGroups": 56,
+  "hourly": [
+    {
+      "n": 114,
+      "rentals": 74848,
+      "mean": 656.561403508772,
+      "day_type": "Weekend/holiday",
+      "hour": 0
+    },
+    {
+      "n": 114,
+      "rentals": 61398,
+      "mean": 538.578947368421,
+      "day_type": "Weekend/holiday",
+      "hour": 1
+    },
+    {
+      "n": 114,
+      "rentals": 46132,
+      "mean": 404.6666666666667,
+      "day_type": "Weekend/holiday",
+      "hour": 2
+    },
+    {
+      "n": 114,
+      "rentals": 31897,
+      "mean": 279.79824561403507,
+      "day_type": "Weekend/holiday",
+      "hour": 3
+    },
+    {
+      "n": 114,
+      "rentals": 19600,
+      "mean": 171.9298245614035,
+      "day_type": "Weekend/holiday",
+      "hour": 4
+    },
+    {
+      "n": 114,
+      "rentals": 14086,
+      "mean": 123.56140350877193,
+      "day_type": "Weekend/holiday",
+      "hour": 5
+    },
+    {
+      "n": 114,
+      "rentals": 18707,
+      "mean": 164.09649122807016,
+      "day_type": "Weekend/holiday",
+      "hour": 6
+    },
+    {
+      "n": 115,
+      "rentals": 29538,
+      "mean": 256.8521739130435,
+      "day_type": "Weekend/holiday",
+      "hour": 7
+    },
+    {
+      "n": 115,
+      "rentals": 48587,
+      "mean": 422.495652173913,
+      "day_type": "Weekend/holiday",
+      "hour": 8
+    },
+    {
+      "n": 115,
+      "rentals": 58038,
+      "mean": 504.67826086956524,
+      "day_type": "Weekend/holiday",
+      "hour": 9
+    },
+    {
+      "n": 115,
+      "rentals": 63376,
+      "mean": 551.0956521739131,
+      "day_type": "Weekend/holiday",
+      "hour": 10
+    },
+    {
+      "n": 115,
+      "rentals": 73635,
+      "mean": 640.304347826087,
+      "day_type": "Weekend/holiday",
+      "hour": 11
+    },
+    {
+      "n": 115,
+      "rentals": 89451,
+      "mean": 777.8347826086956,
+      "day_type": "Weekend/holiday",
+      "hour": 12
+    },
+    {
+      "n": 115,
+      "rentals": 101573,
+      "mean": 883.2434782608696,
+      "day_type": "Weekend/holiday",
+      "hour": 13
+    },
+    {
+      "n": 115,
+      "rentals": 107429,
+      "mean": 934.1652173913044,
+      "day_type": "Weekend/holiday",
+      "hour": 14
+    },
+    {
+      "n": 115,
+      "rentals": 115788,
+      "mean": 1006.8521739130434,
+      "day_type": "Weekend/holiday",
+      "hour": 15
+    },
+    {
+      "n": 115,
+      "rentals": 123356,
+      "mean": 1072.6608695652174,
+      "day_type": "Weekend/holiday",
+      "hour": 16
+    },
+    {
+      "n": 115,
+      "rentals": 131187,
+      "mean": 1140.7565217391304,
+      "day_type": "Weekend/holiday",
+      "hour": 17
+    },
+    {
+      "n": 115,
+      "rentals": 128185,
+      "mean": 1114.6521739130435,
+      "day_type": "Weekend/holiday",
+      "hour": 18
+    },
+    {
+      "n": 115,
+      "rentals": 119517,
+      "mean": 1039.2782608695652,
+      "day_type": "Weekend/holiday",
+      "hour": 19
+    },
+    {
+      "n": 115,
+      "rentals": 114922,
+      "mean": 999.3217391304348,
+      "day_type": "Weekend/holiday",
+      "hour": 20
+    },
+    {
+      "n": 115,
+      "rentals": 110147,
+      "mean": 957.8,
+      "day_type": "Weekend/holiday",
+      "hour": 21
+    },
+    {
+      "n": 115,
+      "rentals": 96866,
+      "mean": 842.3130434782609,
+      "day_type": "Weekend/holiday",
+      "hour": 22
+    },
+    {
+      "n": 115,
+      "rentals": 74703,
+      "mean": 649.591304347826,
+      "day_type": "Weekend/holiday",
+      "hour": 23
+    },
+    {
+      "n": 238,
+      "rentals": 122785,
+      "mean": 515.9033613445379,
+      "day_type": "Working day",
+      "hour": 0
+    },
+    {
+      "n": 238,
+      "rentals": 94159,
+      "mean": 395.62605042016804,
+      "day_type": "Working day",
+      "hour": 1
+    },
+    {
+      "n": 238,
+      "rentals": 63963,
+      "mean": 268.75210084033614,
+      "day_type": "Working day",
+      "hour": 2
+    },
+    {
+      "n": 238,
+      "rentals": 42319,
+      "mean": 177.8109243697479,
+      "day_type": "Working day",
+      "hour": 3
+    },
+    {
+      "n": 238,
+      "rentals": 28796,
+      "mean": 120.99159663865547,
+      "day_type": "Working day",
+      "hour": 4
+    },
+    {
+      "n": 238,
+      "rentals": 36679,
+      "mean": 154.11344537815125,
+      "day_type": "Working day",
+      "hour": 5
+    },
+    {
+      "n": 238,
+      "rentals": 86254,
+      "mean": 362.4117647058824,
+      "day_type": "Working day",
+      "hour": 6
+    },
+    {
+      "n": 238,
+      "rentals": 191654,
+      "mean": 805.2689075630252,
+      "day_type": "Working day",
+      "hour": 7
+    },
+    {
+      "n": 238,
+      "rentals": 322144,
+      "mean": 1353.546218487395,
+      "day_type": "Working day",
+      "hour": 8
+    },
+    {
+      "n": 238,
+      "rentals": 177746,
+      "mean": 746.8319327731092,
+      "day_type": "Working day",
+      "hour": 9
+    },
+    {
+      "n": 238,
+      "rentals": 129279,
+      "mean": 543.1890756302521,
+      "day_type": "Working day",
+      "hour": 10
+    },
+    {
+      "n": 238,
+      "rentals": 145676,
+      "mean": 612.0840336134454,
+      "day_type": "Working day",
+      "hour": 11
+    },
+    {
+      "n": 238,
+      "rentals": 165845,
+      "mean": 696.8277310924369,
+      "day_type": "Working day",
+      "hour": 12
+    },
+    {
+      "n": 238,
+      "rentals": 166062,
+      "mean": 697.7394957983194,
+      "day_type": "Working day",
+      "hour": 13
+    },
+    {
+      "n": 238,
+      "rentals": 169542,
+      "mean": 712.3613445378152,
+      "day_type": "Working day",
+      "hour": 14
+    },
+    {
+      "n": 238,
+      "rentals": 186865,
+      "mean": 785.1470588235294,
+      "day_type": "Working day",
+      "hour": 15
+    },
+    {
+      "n": 238,
+      "rentals": 216321,
+      "mean": 908.9117647058823,
+      "day_type": "Working day",
+      "hour": 16
+    },
+    {
+      "n": 238,
+      "rentals": 284369,
+      "mean": 1194.827731092437,
+      "day_type": "Working day",
+      "hour": 17
+    },
+    {
+      "n": 238,
+      "rentals": 420383,
+      "mean": 1766.31512605042,
+      "day_type": "Working day",
+      "hour": 18
+    },
+    {
+      "n": 238,
+      "rentals": 316712,
+      "mean": 1330.7226890756303,
+      "day_type": "Working day",
+      "hour": 19
+    },
+    {
+      "n": 238,
+      "rentals": 275250,
+      "mean": 1156.5126050420167,
+      "day_type": "Working day",
+      "hour": 20
+    },
+    {
+      "n": 238,
+      "rentals": 266332,
+      "mean": 1119.0420168067226,
+      "day_type": "Working day",
+      "hour": 21
+    },
+    {
+      "n": 238,
+      "rentals": 239955,
+      "mean": 1008.2142857142857,
+      "day_type": "Working day",
+      "hour": 22
+    },
+    {
+      "n": 238,
+      "rentals": 170258,
+      "mean": 715.3697478991596,
+      "day_type": "Working day",
+      "hour": 23
+    }
+  ],
+  "weather": [
+    {
+      "n": 1047,
+      "rentals": 1298306,
+      "mean": 1240.0248328557784,
+      "season": "Autumn",
+      "condition": "Dry"
+    },
+    {
+      "n": 56,
+      "rentals": 9698,
+      "mean": 173.17857142857142,
+      "season": "Autumn",
+      "condition": "Rain"
+    },
+    {
+      "n": 1166,
+      "rentals": 1215062,
+      "mean": 1042.0771869639793,
+      "season": "Spring",
+      "condition": "Dry"
+    },
+    {
+      "n": 94,
+      "rentals": 10782,
+      "mean": 114.70212765957447,
+      "season": "Spring",
+      "condition": "Rain"
+    },
+    {
+      "n": 1180,
+      "rentals": 1522102,
+      "mean": 1289.9169491525424,
+      "season": "Summer",
+      "condition": "Dry"
+    },
+    {
+      "n": 108,
+      "rentals": 36385,
+      "mean": 336.89814814814815,
+      "season": "Summer",
+      "condition": "Rain"
+    },
+    {
+      "n": 1029,
+      "rentals": 318627,
+      "mean": 309.6472303206997,
+      "season": "Winter",
+      "condition": "Dry"
+    },
+    {
+      "n": 9,
+      "rentals": 691,
+      "mean": 76.77777777777777,
+      "season": "Winter",
+      "condition": "Rain"
+    }
+  ],
+  "peaks": [
+    {
+      "n": 238,
+      "rentals": 420383,
+      "mean": 1766.31512605042,
+      "day_type": "Working day",
+      "hour": 18
+    },
+    {
+      "n": 115,
+      "rentals": 131187,
+      "mean": 1140.7565217391304,
+      "day_type": "Weekend/holiday",
+      "hour": 17
+    }
+  ],
+  "seasonComparison": [
+    {
+      "season": "Winter",
+      "rain": {
+        "n": 9,
+        "rentals": 691,
+        "mean": 76.77777777777777,
+        "season": "Winter",
+        "condition": "Rain"
+      },
+      "dry": {
+        "n": 1029,
+        "rentals": 318627,
+        "mean": 309.6472303206997,
+        "season": "Winter",
+        "condition": "Dry"
+      },
+      "eligible": false,
+      "lower_pct": 75.20475875135084
+    },
+    {
+      "season": "Spring",
+      "rain": {
+        "n": 94,
+        "rentals": 10782,
+        "mean": 114.70212765957447,
+        "season": "Spring",
+        "condition": "Rain"
+      },
+      "dry": {
+        "n": 1166,
+        "rentals": 1215062,
+        "mean": 1042.0771869639793,
+        "season": "Spring",
+        "condition": "Dry"
+      },
+      "eligible": true,
+      "lower_pct": 88.99293362387567
+    },
+    {
+      "season": "Summer",
+      "rain": {
+        "n": 108,
+        "rentals": 36385,
+        "mean": 336.89814814814815,
+        "season": "Summer",
+        "condition": "Rain"
+      },
+      "dry": {
+        "n": 1180,
+        "rentals": 1522102,
+        "mean": 1289.9169491525424,
+        "season": "Summer",
+        "condition": "Dry"
+      },
+      "eligible": true,
+      "lower_pct": 73.88218300647297
+    },
+    {
+      "season": "Autumn",
+      "rain": {
+        "n": 56,
+        "rentals": 9698,
+        "mean": 173.17857142857142,
+        "season": "Autumn",
+        "condition": "Rain"
+      },
+      "dry": {
+        "n": 1047,
+        "rentals": 1298306,
+        "mean": 1240.0248328557784,
+        "season": "Autumn",
+        "condition": "Dry"
+      },
+      "eligible": true,
+      "lower_pct": 86.03426585984242
+    }
+  ]
+}

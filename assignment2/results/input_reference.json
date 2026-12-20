@@ -1,0 +1,350 @@
+{
+  "sourceRows": 8760,
+  "duplicates": 0,
+  "documents": 8760,
+  "operatingHours": 8465,
+  "closedHours": 295,
+  "firstLocalDate": "2017-12-01",
+  "lastLocalDate": "2018-11-30",
+  "sourceSha256": "373339b71a8935d69e9af0abf26a70744632119862eeb3919efb389a7b749c60",
+  "hourly": [
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 0,
+      "n": 114,
+      "rentals": 74848
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 1,
+      "n": 114,
+      "rentals": 61398
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 2,
+      "n": 114,
+      "rentals": 46132
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 3,
+      "n": 114,
+      "rentals": 31897
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 4,
+      "n": 114,
+      "rentals": 19600
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 5,
+      "n": 114,
+      "rentals": 14086
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 6,
+      "n": 114,
+      "rentals": 18707
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 7,
+      "n": 115,
+      "rentals": 29538
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 8,
+      "n": 115,
+      "rentals": 48587
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 9,
+      "n": 115,
+      "rentals": 58038
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 10,
+      "n": 115,
+      "rentals": 63376
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 11,
+      "n": 115,
+      "rentals": 73635
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 12,
+      "n": 115,
+      "rentals": 89451
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 13,
+      "n": 115,
+      "rentals": 101573
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 14,
+      "n": 115,
+      "rentals": 107429
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 15,
+      "n": 115,
+      "rentals": 115788
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 16,
+      "n": 115,
+      "rentals": 123356
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 17,
+      "n": 115,
+      "rentals": 131187
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 18,
+      "n": 115,
+      "rentals": 128185
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 19,
+      "n": 115,
+      "rentals": 119517
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 20,
+      "n": 115,
+      "rentals": 114922
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 21,
+      "n": 115,
+      "rentals": 110147
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 22,
+      "n": 115,
+      "rentals": 96866
+    },
+    {
+      "day_type": "Weekend/holiday",
+      "hour": 23,
+      "n": 115,
+      "rentals": 74703
+    },
+    {
+      "day_type": "Working day",
+      "hour": 0,
+      "n": 238,
+      "rentals": 122785
+    },
+    {
+      "day_type": "Working day",
+      "hour": 1,
+      "n": 238,
+      "rentals": 94159
+    },
+    {
+      "day_type": "Working day",
+      "hour": 2,
+      "n": 238,
+      "rentals": 63963
+    },
+    {
+      "day_type": "Working day",
+      "hour": 3,
+      "n": 238,
+      "rentals": 42319
+    },
+    {
+      "day_type": "Working day",
+      "hour": 4,
+      "n": 238,
+      "rentals": 28796
+    },
+    {
+      "day_type": "Working day",
+      "hour": 5,
+      "n": 238,
+      "rentals": 36679
+    },
+    {
+      "day_type": "Working day",
+      "hour": 6,
+      "n": 238,
+      "rentals": 86254
+    },
+    {
+      "day_type": "Working day",
+      "hour": 7,
+      "n": 238,
+      "rentals": 191654
+    },
+    {
+      "day_type": "Working day",
+      "hour": 8,
+      "n": 238,
+      "rentals": 322144
+    },
+    {
+      "day_type": "Working day",
+      "hour": 9,
+      "n": 238,
+      "rentals": 177746
+    },
+    {
+      "day_type": "Working day",
+      "hour": 10,
+      "n": 238,
+      "rentals": 129279
+    },
+    {
+      "day_type": "Working day",
+      "hour": 11,
+      "n": 238,
+      "rentals": 145676
+    },
+    {
+      "day_type": "Working day",
+      "hour": 12,
+      "n": 238,
+      "rentals": 165845
+    },
+    {
+      "day_type": "Working day",
+      "hour": 13,
+      "n": 238,
+      "rentals": 166062
+    },
+    {
+      "day_type": "Working day",
+      "hour": 14,
+      "n": 238,
+      "rentals": 169542
+    },
+    {
+      "day_type": "Working day",
+      "hour": 15,
+      "n": 238,
+      "rentals": 186865
+    },
+    {
+      "day_type": "Working day",
+      "hour": 16,
+      "n": 238,
+      "rentals": 216321
+    },
+    {
+      "day_type": "Working day",
+      "hour": 17,
+      "n": 238,
+      "rentals": 284369
+    },
+    {
+      "day_type": "Working day",
+      "hour": 18,
+      "n": 238,
+      "rentals": 420383
+    },
+    {
+      "day_type": "Working day",
+      "hour": 19,
+      "n": 238,
+      "rentals": 316712
+    },
+    {
+      "day_type": "Working day",
+      "hour": 20,
+      "n": 238,
+      "rentals": 275250
+    },
+    {
+      "day_type": "Working day",
+      "hour": 21,
+      "n": 238,
+      "rentals": 266332
+    },
+    {
+      "day_type": "Working day",
+      "hour": 22,
+      "n": 238,
+      "rentals": 239955
+    },
+    {
+      "day_type": "Working day",
+      "hour": 23,
+      "n": 238,
+      "rentals": 170258
+    }
+  ],
+  "weather": [
+    {
+      "season": "Autumn",
+      "condition": "Dry",
+      "n": 1047,
+      "rentals": 1298306
+    },
+    {
+      "season": "Autumn",
+      "condition": "Rain",
+      "n": 56,
+      "rentals": 9698
+    },
+    {
+      "season": "Spring",
+      "condition": "Dry",
+      "n": 1166,
+      "rentals": 1215062
+    },
+    {
+      "season": "Spring",
+      "condition": "Rain",
+      "n": 94,
+      "rentals": 10782
+    },
+    {
+      "season": "Summer",
+      "condition": "Dry",
+      "n": 1180,
+      "rentals": 1522102
+    },
+    {
+      "season": "Summer",
+      "condition": "Rain",
+      "n": 108,
+      "rentals": 36385
+    },
+    {
+      "season": "Winter",
+      "condition": "Dry",
+      "n": 1029,
+      "rentals": 318627
+    },
+    {
+      "season": "Winter",
+      "condition": "Rain",
+      "n": 9,
+      "rentals": 691
+    }
+  ]
+}

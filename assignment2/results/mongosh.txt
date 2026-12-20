@@ -1,0 +1,17 @@
+MongoDB 9.0.8 | Seoul Bike Sharing Demand
+{
+  documents: 8760,
+  closedHours: 295,
+  verifiedGroups: 56,
+  peaks: [
+    {
+      n: 238,
+      rentals: 420383,
+      mean: 1766.31512605042,
+      day_type: 'Working day',
+      hour: 18
+    },
+    {
+      n: 115,
+      rentals: 131187,
+      mean: 1140.7565217391304,
