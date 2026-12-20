@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "stores": {
+      "staging": 3,
+      "clean": 3
+    },
+    "customers": {
+      "staging": 450,
+      "clean": 450
+    },
+    "products": {
+      "staging": 9,
+      "clean": 9
+    },
+    "units": {
+      "staging": 1594,
+      "clean": 1594
+    },
+    "orders": {
+      "staging": 1201,
+      "clean": 1200
+    },
+    "returns": {
+      "staging": 70,
+      "clean": 70
+    }
+  },
+  "normalized_grades": 1,
+  "completed": 1089,
+  "cancelled": 111,
+  "aged_stock": {
+    "Delhi": 47,
+    "Noida": 35,
+    "Gurugram": 29
+  },
+  "completed_by_category": {
+    "Phone": {
+      "units": 446,
+      "gross_inr": 5928600
+    },
+    "Laptop": {
+      "units": 422,
+      "gross_inr": 11496410
+    },
+    "Tablet": {
+      "units": 446,
+      "gross_inr": 6661440
+    }
+  },
+  "returns_by_grade": {
+    "A": {
+      "sold": 625,
+      "returned": 21,
+      "return_pct": 3.36
+    },
+    "B": {
+      "sold": 515,
+      "returned": 23,
+      "return_pct": 4.466019417475728
+    },
+    "C": {
+      "sold": 174,
+      "returned": 26,
+      "return_pct": 14.942528735632184
+    }
+  },
+  "gross_inr": 24086450,
+  "refunds_inr": 1271130,
+  "net_inr": 22815320,
+  "sample_claim": {
+    "_id": "R0001",
+    "order_id": "O0023",
+    "unit_id": "U00026",
+    "claimed_at": "2026-04-30T01:02:00Z",
+    "reason": "Connectivity",
+    "refund_inr": 13500
+  }
+}
