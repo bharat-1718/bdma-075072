@@ -1,0 +1,71 @@
+name: Verify MongoDB assignments
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-mongodb.yml'
+permissions:
+  contents: write
+concurrency:
+  group: mongodb-assignment-evidence
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Start single-node replica set
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker run -d --name bdma-mongo -v "$GITHUB_WORKSPACE:/workspace" mongo:8.0 --replSet rs0 --bind_ip_all
+          for i in {1..60}; do
+            if docker exec bdma-mongo mongosh --quiet --eval 'db.adminCommand({ping:1}).ok' >/dev/null 2>&1; then break; fi
+            sleep 2
+          done
+          docker exec bdma-mongo mongosh --quiet --eval 'const r=rs.initiate({_id:"rs0",members:[{_id:0,host:"localhost:27017"}]}); if(r.ok!==1) quit(1);'
+          for i in {1..60}; do
+            if docker exec bdma-mongo mongosh --quiet --eval 'if (!db.hello().isWritablePrimary) quit(1);' >/dev/null 2>&1; then break; fi
+            sleep 2
+          done
+          docker exec bdma-mongo mongosh --quiet --eval 'const s=rs.status(), h=db.hello(); if (!h.isWritablePrimary) quit(1); print(JSON.stringify({set:s.set,primary:h.isWritablePrimary,members:s.members.length,version:db.version(),state:s.members[0].stateStr},null,2));' > replica_status.json
+      - name: Run both assignments and reconcile query outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          uri='mongodb://localhost:27017/?replicaSet=rs0&serverSelectionTimeoutMS=8000'
+          python assignment1/generate.py
+          python assignment1/reference.py
+          python assignment2/prepare.py
+          for dir in assignment1 assignment2; do
+            docker exec --user "$(id -u):$(id -g)" -e HOME=/tmp -w "/workspace/$dir" bdma-mongo \
+              mongosh "$uri" --quiet --file run.js 2>&1 | tee "$dir/results/mongosh.txt"
+          done
+          python assignment1/reference.py
+      - name: Build reports and query evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install matplotlib pypdf
+          python reproduce.py
+      - name: Publish verified coursework results
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add replica_status.json assignment1/README.md assignment2/README.md \
+              assignment1/Assignment1_Report.* assignment2/Assignment2_Report.* \
+              assignment1/results assignment2/results
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish verified MongoDB replica-set evidence for both assignments'
+            git push origin HEAD:main
+          fi
+      - name: MongoDB startup diagnostics
+        if: failure()
+        run: docker logs --tail 60 bdma-mongo
