@@ -1,4 +1,4 @@
-MongoDB 9.0.8 | Seoul Bike Sharing Demand
+MongoDB 8.0.40 | Seoul Bike Sharing Demand
 {
   documents: 8760,
   closedHours: 295,
@@ -15,3 +15,87 @@ MongoDB 9.0.8 | Seoul Bike Sharing Demand
       n: 115,
       rentals: 131187,
       mean: 1140.7565217391304,
+      day_type: 'Weekend/holiday',
+      hour: 17
+    }
+  ],
+  minimumHours: 30,
+  seasonComparison: [
+    {
+      season: 'Winter',
+      rain: {
+        n: 9,
+        rentals: 691,
+        mean: 76.77777777777777,
+        season: 'Winter',
+        condition: 'Rain'
+      },
+      dry: {
+        n: 1029,
+        rentals: 318627,
+        mean: 309.6472303206997,
+        season: 'Winter',
+        condition: 'Dry'
+      },
+      eligible: false,
+      lower_pct: 75.20475875135084
+    },
+    {
+      season: 'Spring',
+      rain: {
+        n: 94,
+        rentals: 10782,
+        mean: 114.70212765957447,
+        season: 'Spring',
+        condition: 'Rain'
+      },
+      dry: {
+        n: 1166,
+        rentals: 1215062,
+        mean: 1042.0771869639793,
+        season: 'Spring',
+        condition: 'Dry'
+      },
+      eligible: true,
+      lower_pct: 88.99293362387567
+    },
+    {
+      season: 'Summer',
+      rain: {
+        n: 108,
+        rentals: 36385,
+        mean: 336.89814814814815,
+        season: 'Summer',
+        condition: 'Rain'
+      },
+      dry: {
+        n: 1180,
+        rentals: 1522102,
+        mean: 1289.9169491525424,
+        season: 'Summer',
+        condition: 'Dry'
+      },
+      eligible: true,
+      lower_pct: 73.88218300647297
+    },
+    {
+      season: 'Autumn',
+      rain: {
+        n: 56,
+        rentals: 9698,
+        mean: 173.17857142857142,
+        season: 'Autumn',
+        condition: 'Rain'
+      },
+      dry: {
+        n: 1047,
+        rentals: 1298306,
+        mean: 1240.0248328557784,
+        season: 'Autumn',
+        condition: 'Dry'
+      },
+      eligible: true,
+      lower_pct: 86.03426585984242
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+MongoDB 8.0.40 | replica set rs0
+
+> Q4 Count cancellations and inspect recent reasons
+{
+  "n": 111,
+  "rows": [
+    {
+      "_id": "O0932",
+      "placed_at": "2026-06-30T16:04:00.000Z",
+      "cancellation_reason": "Payment failed"
+    },
+    {
+      "_id": "O0472",
+      "placed_at": "2026-06-30T09:13:00.000Z",
+      "cancellation_reason": "Payment failed"
+    },
+    {
+      "_id": "O0308",
+      "placed_at": "2026-06-29T10:17:00.000Z",
+      "cancellation_reason": "Payment failed"
+    },
+    {
+      "_id": "O1072",
+      "placed_at": "2026-06-24T05:29:00.000Z",
+      "cancellation_reason": "Customer cancelled"
+    },
+    {
+      "_id": "O0302",
+      "placed_at": "2026-06-22T16:27:00.000Z",
+      "cancellation_reason": "Payment failed"
+    }
+  ]
+}
+
+> Q5 Unwind lines, join products and group completed sales
+[
+  {
+    "_id": "Laptop",
+    "units": 422,
+    "gross_inr": 11496410
+  },
+  {
+    "_id": "Tablet",
+    "units": 446,
+    "gross_inr": 6661440
+  },
+  {
+    "_id": "Phone",
+    "units": 446,
+    "gross_inr": 5928600
+  }
+]
+
+> Q6 Group sold and returned serials by grade
+[
+  {
+    "_id": "A",
+    "sold": 625,
+    "returned": 21,
+    "return_pct": 3.36
+  },
+  {
+    "_id": "B",
+    "sold": 515,
+    "returned": 23,
+    "return_pct": 4.466019417475728
+  },
+  {
+    "_id": "C",
+    "sold": 174,
+    "returned": 26,
+    "return_pct": 14.942528735632186
+  }
+]
+
+> Gross, refunds and net match independent reference
+{
+  "gross_inr": 24086450,
+  "refunds_inr": 1271130,
+  "net_inr": 22815320
+}

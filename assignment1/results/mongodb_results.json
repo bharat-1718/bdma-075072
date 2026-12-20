@@ -1,0 +1,219 @@
+{
+  "mongoVersion": "8.0.40",
+  "counts": {
+    "stores": {
+      "staging": 3,
+      "clean": 3,
+      "duplicateRows": 0
+    },
+    "customers": {
+      "staging": 450,
+      "clean": 450,
+      "duplicateRows": 0
+    },
+    "products": {
+      "staging": 9,
+      "clean": 9,
+      "duplicateRows": 0
+    },
+    "units": {
+      "staging": 1594,
+      "clean": 1594,
+      "duplicateRows": 0
+    },
+    "orders": {
+      "staging": 1201,
+      "clean": 1200,
+      "duplicateRows": 1
+    },
+    "returns": {
+      "staging": 70,
+      "clean": 70,
+      "duplicateRows": 0
+    }
+  },
+  "normalizedGrades": 1,
+  "stageAudit": {
+    "unitReferences": 0,
+    "invalidGrades": 1,
+    "orderReferences": 0,
+    "invalidTotals": 0,
+    "lineReferencesOrLifecycle": 0,
+    "duplicatedSales": 0,
+    "invalidReturns": 0,
+    "duplicatedReturns": 0,
+    "inventoryReconciliation": 0
+  },
+  "cleanAudit": {
+    "unitReferences": 0,
+    "invalidGrades": 0,
+    "orderReferences": 0,
+    "invalidTotals": 0,
+    "lineReferencesOrLifecycle": 0,
+    "duplicatedSales": 0,
+    "invalidReturns": 0,
+    "duplicatedReturns": 0,
+    "inventoryReconciliation": 0
+  },
+  "fixtureAudit": {
+    "unitReferences": 0,
+    "invalidGrades": 1,
+    "orderReferences": 1,
+    "invalidTotals": 0,
+    "lineReferencesOrLifecycle": 0,
+    "duplicatedSales": 1,
+    "invalidReturns": 0,
+    "duplicatedReturns": 0,
+    "inventoryReconciliation": 1
+  },
+  "q1_insert": {
+    "acknowledged": true,
+    "id": "DEMO",
+    "readBack": {
+      "_id": "DEMO",
+      "segment": "Consumer"
+    }
+  },
+  "q2_catalog": {
+    "n": 2,
+    "rows": [
+      {
+        "model": "Aspen 13",
+        "list_price_inr": 24000
+      },
+      {
+        "model": "Maple 14",
+        "list_price_inr": 29000
+      }
+    ]
+  },
+  "q3_agedStock": [
+    {
+      "units": 47,
+      "city": "Delhi"
+    },
+    {
+      "units": 35,
+      "city": "Noida"
+    },
+    {
+      "units": 29,
+      "city": "Gurugram"
+    }
+  ],
+  "q4_cancelled": {
+    "n": 111,
+    "rows": [
+      {
+        "_id": "O0932",
+        "placed_at": "2026-06-30T16:04:00.000Z",
+        "cancellation_reason": "Payment failed"
+      },
+      {
+        "_id": "O0472",
+        "placed_at": "2026-06-30T09:13:00.000Z",
+        "cancellation_reason": "Payment failed"
+      },
+      {
+        "_id": "O0308",
+        "placed_at": "2026-06-29T10:17:00.000Z",
+        "cancellation_reason": "Payment failed"
+      },
+      {
+        "_id": "O1072",
+        "placed_at": "2026-06-24T05:29:00.000Z",
+        "cancellation_reason": "Customer cancelled"
+      },
+      {
+        "_id": "O0302",
+        "placed_at": "2026-06-22T16:27:00.000Z",
+        "cancellation_reason": "Payment failed"
+      }
+    ]
+  },
+  "q5_completedByCategory": [
+    {
+      "_id": "Laptop",
+      "units": 422,
+      "gross_inr": 11496410
+    },
+    {
+      "_id": "Tablet",
+      "units": 446,
+      "gross_inr": 6661440
+    },
+    {
+      "_id": "Phone",
+      "units": 446,
+      "gross_inr": 5928600
+    }
+  ],
+  "q6_returnsByGrade": [
+    {
+      "_id": "A",
+      "sold": 625,
+      "returned": 21,
+      "return_pct": 3.36
+    },
+    {
+      "_id": "B",
+      "sold": 515,
+      "returned": 23,
+      "return_pct": 4.466019417475728
+    },
+    {
+      "_id": "C",
+      "sold": 174,
+      "returned": 26,
+      "return_pct": 14.942528735632186
+    }
+  ],
+  "trace": {
+    "returned": {
+      "_id": "R0001",
+      "order_id": "O0023",
+      "unit_id": "U00026",
+      "claimed_at": "2026-04-30T01:02:00.000Z",
+      "reason": "Connectivity",
+      "refund_inr": 13500
+    },
+    "serial": {
+      "_id": "U00026",
+      "store_id": "S3",
+      "product_id": "P06",
+      "received_at": "2026-02-15T01:02:00.000Z",
+      "grade": "C",
+      "state": "returned"
+    },
+    "order": {
+      "_id": "O0023",
+      "store_id": "S3",
+      "customer_id": "C0281",
+      "placed_at": "2026-04-20T01:02:00.000Z",
+      "status": "completed",
+      "items": [
+        {
+          "product_id": "P05",
+          "unit_id": "U00024",
+          "price_inr": 12760
+        },
+        {
+          "product_id": "P08",
+          "unit_id": "U00025",
+          "price_inr": 14080
+        },
+        {
+          "product_id": "P06",
+          "unit_id": "U00026",
+          "price_inr": 13500
+        }
+      ],
+      "total_inr": 40340
+    }
+  },
+  "reconciliation": {
+    "gross_inr": 24086450,
+    "refunds_inr": 1271130,
+    "net_inr": 22815320
+  }
+}

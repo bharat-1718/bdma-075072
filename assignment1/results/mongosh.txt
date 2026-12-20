@@ -1,0 +1,125 @@
+MongoDB 8.0.40 | Second Circuit
+{
+  counts: {
+    stores: {
+      staging: 3,
+      clean: 3,
+      duplicateRows: 0
+    },
+    customers: {
+      staging: 450,
+      clean: 450,
+      duplicateRows: 0
+    },
+    products: {
+      staging: 9,
+      clean: 9,
+      duplicateRows: 0
+    },
+    units: {
+      staging: 1594,
+      clean: 1594,
+      duplicateRows: 0
+    },
+    orders: {
+      staging: 1201,
+      clean: 1200,
+      duplicateRows: 1
+    },
+    returns: {
+      staging: 70,
+      clean: 70,
+      duplicateRows: 0
+    }
+  },
+  normalizedGrades: 1,
+  cleanAudit: {
+    unitReferences: 0,
+    invalidGrades: 0,
+    orderReferences: 0,
+    invalidTotals: 0,
+    lineReferencesOrLifecycle: 0,
+    duplicatedSales: 0,
+    invalidReturns: 0,
+    duplicatedReturns: 0,
+    inventoryReconciliation: 0
+  },
+  q1: {
+    acknowledged: true,
+    id: 'DEMO',
+    readBack: {
+      _id: 'DEMO',
+      segment: 'Consumer'
+    }
+  },
+  q2: {
+    n: 2,
+    rows: [
+      {
+        model: 'Aspen 13',
+        list_price_inr: 24000
+      },
+      {
+        model: 'Maple 14',
+        list_price_inr: 29000
+      }
+    ]
+  },
+  q3: [
+    {
+      units: 47,
+      city: 'Delhi'
+    },
+    {
+      units: 35,
+      city: 'Noida'
+    },
+    {
+      units: 29,
+      city: 'Gurugram'
+    }
+  ],
+  q4: 111,
+  q5: [
+    {
+      _id: 'Laptop',
+      units: 422,
+      gross_inr: 11496410
+    },
+    {
+      _id: 'Tablet',
+      units: 446,
+      gross_inr: 6661440
+    },
+    {
+      _id: 'Phone',
+      units: 446,
+      gross_inr: 5928600
+    }
+  ],
+  q6: [
+    {
+      _id: 'A',
+      sold: 625,
+      returned: 21,
+      return_pct: 3.36
+    },
+    {
+      _id: 'B',
+      sold: 515,
+      returned: 23,
+      return_pct: 4.466019417475728
+    },
+    {
+      _id: 'C',
+      sold: 174,
+      returned: 26,
+      return_pct: 14.942528735632186
+    }
+  ],
+  reconciliation: {
+    gross_inr: 24086450,
+    refunds_inr: 1271130,
+    net_inr: 22815320
+  }
+}

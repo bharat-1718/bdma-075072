@@ -1,0 +1,42 @@
+MongoDB 8.0.40 | replica set rs0
+
+> Q1 Insert and read demo customer
+{
+  "acknowledged": true,
+  "id": "DEMO",
+  "readBack": {
+    "_id": "DEMO",
+    "segment": "Consumer"
+  }
+}
+
+> Q2 Find, project, sort and count catalog products
+{
+  "n": 2,
+  "rows": [
+    {
+      "model": "Aspen 13",
+      "list_price_inr": 24000
+    },
+    {
+      "model": "Maple 14",
+      "list_price_inr": 29000
+    }
+  ]
+}
+
+> Q3 Aggregate aged available inventory by city
+[
+  {
+    "units": 47,
+    "city": "Delhi"
+  },
+  {
+    "units": 35,
+    "city": "Noida"
+  },
+  {
+    "units": 29,
+    "city": "Gurugram"
+  }
+]

@@ -39,7 +39,13 @@ The MongoDB script rebuilds the named collections in **second_circuit_staging**,
 | Q5 Unwind embedded order items and look up product category | Rank gross sales across categories |
 | Q6 Compare observed returns by device grade | Decide which grade to sample for quality checks |
 
-The query program includes one worked order/serial/return trace and cross-checks gross sales and return counts. The report uses the independently validated [Python results](results/python_reference.json). The data cleaning and fixture checks also pass in mongosh without a database connection. A server-backed rerun of the updated queries is pending.
+The query program includes one worked order/serial/return trace and cross-checks gross sales and return counts. The report uses the independently validated [Python results](results/python_reference.json). The data cleaning and fixture checks also pass in mongosh without a database connection.
+
+<!-- MONGODB EVIDENCE START -->
+## MongoDB execution evidence
+
+The [GitHub Actions run](https://github.com/bharat-1718/bdma-075072/actions/workflows/verify-mongodb.yml) reproduces the analysis on a single-node MongoDB replica set. See the [queries](run.js), [MongoDB results](results/mongodb_results.json), [terminal transcript](results/mongosh.txt), [query output images](results/screenshots/) and [replica status](../replica_status.json). The PNGs render values captured by the live query run.
+<!-- MONGODB EVIDENCE END -->
 
 ## Scope
 

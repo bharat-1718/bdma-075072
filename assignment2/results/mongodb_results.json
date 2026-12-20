@@ -1,5 +1,5 @@
 {
-  "mongoVersion": "9.0.8",
+  "mongoVersion": "8.0.40",
   "documents": 8760,
   "closedHours": 295,
   "minimumHours": 30,

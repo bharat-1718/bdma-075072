@@ -26,7 +26,11 @@ mongosh "mongodb://127.0.0.1:27017" --quiet --file run.js | Tee-Object results/m
 
 The loader rebuilds **seoul_bike_demand.observations**. Use a local test server or dedicated Atlas project and keep credentials out of Git. Python parses dates as day/month/year, checks source categories and numeric ranges, and deduplicates exact observations by local timestamp. It stops on conflicts or malformed values. MongoDB uses a unique time index, filters eligible records before aggregation, and reconciles every hourly and season/weather bucket against Python. [results/input_reference.json](results/input_reference.json) contains row/closure counts, source hash and independent group totals.
 
-MongoDB 9.0.8 matched the Python reference for all 56 groups and the counts of all 8,760 documents, including 295 closed hours. The [MongoDB output](results/mongodb_results.json) and [terminal transcript](results/mongosh.txt) record the local run.
+<!-- MONGODB EVIDENCE START -->
+## MongoDB execution evidence
+
+The [GitHub Actions run](https://github.com/bharat-1718/bdma-075072/actions/workflows/verify-mongodb.yml) reproduces the analysis on a single-node MongoDB replica set. See the [queries](run.js), [MongoDB results](results/mongodb_results.json), [terminal transcript](results/mongosh.txt), [query output images](results/screenshots/) and [replica status](../replica_status.json). The PNGs render values captured by the live query run.
+<!-- MONGODB EVIDENCE END -->
 
 ## Limits and submission
 

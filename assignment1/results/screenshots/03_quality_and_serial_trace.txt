@@ -1,0 +1,50 @@
+MongoDB 8.0.40 | replica set rs0
+
+> Clean audit failure counts
+{
+  "unitReferences": 0,
+  "invalidGrades": 0,
+  "orderReferences": 0,
+  "invalidTotals": 0,
+  "lineReferencesOrLifecycle": 0,
+  "duplicatedSales": 0,
+  "invalidReturns": 0,
+  "duplicatedReturns": 0,
+  "inventoryReconciliation": 0
+}
+
+> Separate invalid-record fixture
+{
+  "unitReferences": 0,
+  "invalidGrades": 1,
+  "orderReferences": 1,
+  "invalidTotals": 0,
+  "lineReferencesOrLifecycle": 0,
+  "duplicatedSales": 1,
+  "invalidReturns": 0,
+  "duplicatedReturns": 0,
+  "inventoryReconciliation": 1
+}
+
+> Return claim and serial
+{
+  "returned": {
+    "_id": "R0001",
+    "order_id": "O0023",
+    "unit_id": "U00026",
+    "claimed_at": "2026-04-30T01:02:00.000Z",
+    "reason": "Connectivity",
+    "refund_inr": 13500
+  },
+  "serial": {
+    "_id": "U00026",
+    "store_id": "S3",
+    "product_id": "P06",
+    "received_at": "2026-02-15T01:02:00.000Z",
+    "grade": "C",
+    "state": "returned"
+  }
+}
+
+> Linked order
+"O0023"

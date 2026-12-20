@@ -1,0 +1,24 @@
+MongoDB 8.0.40 | replica set rs0
+
+> Match operating hours, group by day type and hour, and calculate means
+{
+  "documents": 8760,
+  "closedHours": 295,
+  "verifiedGroups": 56,
+  "peaks": [
+    {
+      "n": 238,
+      "rentals": 420383,
+      "mean": 1766.31512605042,
+      "day_type": "Working day",
+      "hour": 18
+    },
+    {
+      "n": 115,
+      "rentals": 131187,
+      "mean": 1140.7565217391304,
+      "day_type": "Weekend/holiday",
+      "hour": 17
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+MongoDB 8.0.40 | replica set rs0
+
+> Group operating, snow-free daytime hours by season and rainfall
+[
+  {
+    "season": "Winter",
+    "included": false,
+    "rain_hours": 9,
+    "dry_hours": 1029,
+    "relative_gap_pct": 75.2
+  },
+  {
+    "season": "Spring",
+    "included": true,
+    "rain_hours": 94,
+    "dry_hours": 1166,
+    "relative_gap_pct": 88.99
+  },
+  {
+    "season": "Summer",
+    "included": true,
+    "rain_hours": 108,
+    "dry_hours": 1180,
+    "relative_gap_pct": 73.88
+  },
+  {
+    "season": "Autumn",
+    "included": true,
+    "rain_hours": 56,
+    "dry_hours": 1047,
+    "relative_gap_pct": 86.03
+  }
+]
